@@ -31,8 +31,4 @@ From the project root, run:
 python -m http.server 8080 --bind 0.0.0.0
 ```
 
-Open `http://localhost:8080` or `http://127.0.0.1:8080`.
-
-## Vercel deployment
-
-Deploy the project root with **Framework Preset** set to `Other`, an empty **Build Command**, and `.` as **Output Directory**.
+[Click here to view the deployed project] (https://dainty-figolla-117ecc.netlify.app/)
